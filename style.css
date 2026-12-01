@@ -1,0 +1,250 @@
+:root {
+    --merah: #7b0f12;
+    --merah-tua: #5e0a0d;
+    --merah-terang: #c0392b;
+    --merah-muda: #f0e4e4;
+    --krem: #fbf6f6;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--krem);
+}
+
+/* Navbar merah marun dengan garis merah terang */
+#main-navbar {
+    background-color: var(--merah);
+    border-bottom: 3px solid var(--merah-terang);
+}
+
+#main-navbar .navbar-brand {
+    font-weight: 700;
+    color: white;
+}
+
+/* Tombol */
+.btn-utama {
+    background-color: var(--merah);
+    border-color: var(--merah);
+    color: white;
+}
+
+.btn-utama:hover {
+    background-color: var(--merah-tua);
+    border-color: var(--merah-tua);
+    color: white;
+}
+
+.btn-outline-utama {
+    border-color: var(--merah);
+    color: var(--merah);
+}
+
+.btn-outline-utama:hover {
+    background-color: var(--merah);
+    color: white;
+}
+
+.btn-gelap {
+    background-color: #333333;
+    border-color: #333333;
+    color: white;
+}
+
+.btn-gelap:hover {
+    background-color: #1a1a1a;
+    color: white;
+}
+
+.kode-pesanan {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--merah);
+}
+
+.harga {
+    color: var(--merah);
+    font-weight: 700;
+}
+
+/* Banner beranda */
+.hero {
+    background: linear-gradient(135deg, var(--merah-tua), #a31d1d);
+    color: white;
+    border-radius: 20px;
+    padding: 32px;
+}
+
+/* Kolom cari */
+.cari-pill {
+    border-radius: 999px;
+    background-color: var(--merah-muda);
+    border: 0;
+    padding-left: 20px;
+}
+
+/* Chip kategori */
+.chip {
+    display: inline-block;
+    padding: 6px 18px;
+    margin: 0 6px 6px 0;
+    border-radius: 12px;
+    background-color: var(--merah-muda);
+    color: var(--merah);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.chip.aktif {
+    background-color: var(--merah);
+    color: white;
+}
+
+/* Label kategori pada kartu menu */
+.tag-kat {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--merah);
+    background-color: white;
+    border: 1px solid var(--merah);
+}
+
+/* Kartu menu */
+.kartu-menu {
+    position: relative;
+    background-color: var(--merah-muda);
+    border-radius: 16px;
+    overflow: hidden;
+    height: 100%;
+}
+
+.foto-menu {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    display: block;
+}
+
+.foto-kosong {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e4d2d2;
+    color: var(--merah);
+    font-size: 2.5rem;
+}
+
+.btn-plus {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 0;
+    background-color: var(--merah);
+    color: white;
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+/* Kartu ringkasan di dashboard penjual */
+.stat {
+    background-color: white;
+    border-radius: 14px;
+    padding: 16px 18px;
+    border-left: 6px solid var(--merah);
+    box-shadow: 0 2px 8px rgba(123, 15, 18, 0.10);
+}
+
+.stat small {
+    color: #6c757d;
+}
+
+.stat h3 {
+    margin: 4px 0 0 0;
+    font-weight: 700;
+    color: var(--merah);
+}
+
+.judul-bagian {
+    border-left: 5px solid var(--merah);
+    padding-left: 10px;
+    font-weight: 700;
+}
+
+/* Halaman login dan signup */
+.halaman-login {
+    background: linear-gradient(135deg, var(--merah-tua), #a31d1d);
+    min-height: 100vh;
+}
+
+.kartu-form {
+    max-width: 480px;
+    margin: 6vh auto;
+    background-color: white;
+    border-radius: 20px;
+    padding: 32px;
+}
+
+.kartu-form h2,
+.kartu-form h3 {
+    color: var(--merah);
+    font-weight: 700;
+}
+
+/* Daftar syarat password */
+.syarat {
+    list-style: none;
+    padding-left: 0;
+    font-size: 0.85rem;
+    margin-bottom: 0;
+}
+
+.syarat li {
+    color: #999;
+}
+
+.syarat li.ok {
+    color: #1e9e5a;
+    font-weight: 600;
+}
+
+.syarat li::before {
+    content: "\2717  ";
+}
+
+.syarat li.ok::before {
+    content: "\2713  ";
+}
+
+/* Struk pembelian */
+.struk {
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: white;
+    border: 2px dashed #b88a8c;
+    border-radius: 6px;
+    padding: 24px;
+    font-family: 'Courier New', monospace;
+}
+
+.struk hr {
+    border-top: 2px dashed #b88a8c;
+    opacity: 1;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    body {
+        background: white;
+    }
+    .struk {
+        border: none;
+    }
+}
